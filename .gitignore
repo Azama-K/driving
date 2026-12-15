@@ -20,3 +20,13 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# 静的ファイル・アップロードファイル
+staticfiles/
+media/
+
+# ログ・環境変数ファイル・SQLite の作業ファイル
+*.log
+.env.*
+!.env.example
+*.sqlite3-journal
